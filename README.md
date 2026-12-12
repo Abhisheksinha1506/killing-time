@@ -1,5 +1,7 @@
 # Killing Time — Tribute
 
+![Concept art: Ghosts drift through a moonlit mansion foyer as an explorer reaches for a glowing Egyptian artifact.](docs/concept-art.svg)
+
 A top-down haunted-estate crawler inspired by **Killing Time (USA)
 (Beta)** — the unreleased PlayStation prototype SLUS-003.90, dumped
 1997-04-28. It is the canceled LJN/3DO port of Studio 3DO's 1996
