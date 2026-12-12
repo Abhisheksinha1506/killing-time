@@ -1,8 +1,4 @@
-// Killing Time — tribute data
-// Evidence: PS1 prototype disc (SLUS-003.90, Apr 1997, LJN/3DO port of
-// Studio 3DO's "Killing Time" — 1996 FPS on a haunted Long Island
 // estate: occult ritual, keys, weapons, Egyptian artifacts, filmed
-// ghost sequences). Docs-only; everything gameplay is tribute-invented
 // in the recovered fiction's spirit.
 
 (function (root) {

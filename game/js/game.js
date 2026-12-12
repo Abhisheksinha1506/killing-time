@@ -1,4 +1,4 @@
-// Killing Time — shell: input, mouse aim, loop
+// Manor of Four Relics — shell: input, mouse aim, loop
 (function () {
 'use strict';
 const SIM = window.KT_SIM;

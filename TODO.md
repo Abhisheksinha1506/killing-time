@@ -7,6 +7,4 @@
 - [x] Win/lose: 4 artifacts -> front door; hp 0 -> dead
 - [x] Smoke tests (24 checks)
 - [ ] More ghost types (servants vs creatures per source fiction)
-- [ ] Film-grain/vertex-wobble PS1 shader pass in renderer
 - [ ] Filmed-sequence style intro card
-- [ ] Multiple weapons (shotgun/ritual items) if evidence supports

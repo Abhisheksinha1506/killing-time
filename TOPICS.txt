@@ -1,5 +1,7 @@
-horror
-ps1
-survival
 exploration
-tribute
+horror
+survival
+fan-game
+browser-game
+html5-canvas
+javascript

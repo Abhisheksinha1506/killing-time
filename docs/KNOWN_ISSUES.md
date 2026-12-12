@@ -7,4 +7,3 @@
 - Locked-door check happens on the leading movement edge; a ghost
   camping a door can body-block progress until dealt with (intended
   pressure, but can feel unfair).
-- No audio; PS1-era presentation approximated with palette/vignette.

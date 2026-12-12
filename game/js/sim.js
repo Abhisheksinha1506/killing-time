@@ -1,5 +1,4 @@
-// Killing Time — simulation core (headless-testable)
-// Top-down mansion crawler tribute: explore rooms, find keys +
+// Manor of Four Relics — simulation core (headless-testable)
 // 4 Egyptian artifacts, escape the front door. Ghosts wander, chase
 // on line-of-sight, and hurt on touch. Pistol (pickup) + melee.
 

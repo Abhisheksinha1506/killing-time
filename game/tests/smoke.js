@@ -1,4 +1,4 @@
-// Killing Time — headless smoke test
+// Manor of Four Relics — headless smoke test
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');

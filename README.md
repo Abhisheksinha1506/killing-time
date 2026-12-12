@@ -1,35 +1,12 @@
-# Killing Time — Tribute
+# Manor of Four Relics
 
 ![Concept art: Ghosts drift through a moonlit mansion foyer as an explorer reaches for a glowing Egyptian artifact.](docs/concept-art.svg)
 
-A top-down haunted-estate crawler inspired by **Killing Time (USA)
-(Beta)** — the unreleased PlayStation prototype SLUS-003.90, dumped
-1997-04-28. It is the canceled LJN/3DO port of Studio 3DO's 1996
-first-person horror shooter: a Long Island mansion bound by a 1930s
-occult ritual, where the player hunts keys, weapons, and Egyptian
-artifacts while fighting the dead. This tribute rebuilds that
-fiction as a playable HTML5 game — because the disc itself cannot
-be inspected without emulation, the gameplay is an original
-implementation in the recovered setting's spirit.
+Explore a haunted mansion, find keys and four relics, and leave by the front door before the ghosts reach you.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-You wake in the mansion's foyer. Somewhere in the dark between the
-library, the dining room, the portrait gallery, the master bedroom,
-and the cellar lie **four Egyptian artifacts** — the things that
-keep the ritual bound. Two of the doors are locked: one needs the
-brass key, one the silver. The silver key itself waits inside the
-cellar, behind the silver door — meaning you must find another way
-in, or the silver key is a reward for pressing deeper first.
-
-Four ghosts haunt the wings. They drift through their rooms until
-you stray within their sight (~190 px with clear line-of-sight),
-then they come for you — fast, cold, and hits hard. Your only
-weapons are what the house gives you: a pistol in the foyer, loose
-shells, bandages, and a blade that never needs reloading.
-
-Collect all four artifacts and the front door — sealed until now —
-will let you leave. Fail to, and the house keeps you.
+**Play it:** https://manor-of-four-relics.vercel.app
 
 ## Features
 
@@ -45,7 +22,7 @@ will let you leave. Fail to, and the house keeps you.
 - **Two-weapon combat** — pistol (6-round mag, shells, R reload,
   280 px range) plus an infinite-use melee blade (short range,
   no ammo) for when the mag runs dry in a dark hallway
-- **PS1-adjacent presentation** — near-black palette, dark floor
+- **retro presentation** — near-black palette, dark floor
  boards, vignette edges, wisp-form ghosts with red eyes, floating
   pickup icons
 - **Headless-testable sim** — all rules in `sim.js`; 24-check
@@ -115,7 +92,6 @@ game/
   js/render.js        renderer: floors, doors, entities, HUD
   js/game.js          input, mouse aim, loop
   tests/smoke.js      24-check headless suite
-wiki/                 source-evidence wiki
 docs/                 build plan, known issues, playtest notes
 ```
 
@@ -123,9 +99,6 @@ docs/                 build plan, known issues, playtest notes
 
 Known gaps:
 
-- **All gameplay is invented** — the beta disc was never run; the
-  tribute extrapolates from the original's documented fiction
-  (estate, ritual, keys, artifacts, ghosts)
 - **Ghost pathfinding is steer-and-slide** — they can catch on wall
   corners; the mansion's open halls make this rare
 - **Door camping is possible** — a ghost parked in a doorway can
@@ -140,32 +113,10 @@ Possible extensions: servant/guest/creature enemy types per the
 original's fiction, ritual-item weapons, a sanity meter, the
 filmed-sequence intro, and multiple mansion layouts.
 
-## Background
-
-The artifact is a fascinating preservation case: a review pressing
-of a game that never shipped — Acclaim licensed three Studio 3DO
-titles for console ports and Killing Time was the only one that
-never made it. The disc sits in the batch as proof that "cancelled"
-means "exists somewhere": a Mitsui Gold CD-R labeled "PSX SAMPLE"
-with a working SLUS executable and a CD-XA movie track. Everything
-the generated docs could confirm — boot serial, track layout,
-region, date — is cited in `wiki/`; everything else is clearly
-labeled tribute invention.
-
 ## Credits
 
-- Game design and code: generated tribute for the game-factory batch
-- Disc identification: Redump/Hidden Palace records for SLUS-003.90
-- Fiction basis: Studio 3DO's original Killing Time documentation
-
-## Disclaimer
-
-This is an unofficial fan tribute for preservation and educational
-purposes, not affiliated with Studio 3DO, LJN, Acclaim, or The 3DO
-Company. The disc image is not included or redistributed; all code,
-art direction, and gameplay here are original work inspired by the
-documented fiction.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

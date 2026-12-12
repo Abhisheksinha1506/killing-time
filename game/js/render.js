@@ -1,4 +1,4 @@
-// Killing Time — canvas renderer: PS1-dithered top-down mansion,
+// Manor of Four Relics — canvas renderer: dithered top-down mansion,
 // ghosts, bullets, pickups, HUD. Deliberately grimy/pixelated.
 (function (root) {
 'use strict';
@@ -146,7 +146,7 @@ function draw(s) {
     ctx.textAlign = 'center'; ctx.fillStyle = '#e8d8a0'; ctx.font = '15px monospace';
     ctx.fillText(s.msg, cw / 2, 44);
   }
-  if (s.scene === 'title') overlay('KILLING TIME', 'A haunted-estate tribute — USA Beta (SLUS-003.90)', 'Find 4 artifacts. Escape the front door. Do not let them touch you.');
+  if (s.scene === 'title') overlay('MANOR OF FOUR RELICS', 'Unofficial fan game', 'Find 4 artifacts. Escape the front door. Do not let them touch you.');
   if (s.scene === 'dead') overlay('YOU DIED', `Artifacts ${s.artifacts}/4 — Kills ${s.kills}`, 'Press ENTER to try again');
   if (s.scene === 'win') overlay('YOU ESCAPED', 'The ritual is broken. Dawn comes.', 'Press ENTER to play again');
 }
