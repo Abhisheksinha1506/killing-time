@@ -1,7 +1,6 @@
 exploration
 horror
 survival
-fan-game
 browser-game
 html5-canvas
 javascript

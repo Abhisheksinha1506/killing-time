@@ -1,4 +1,4 @@
-# Build Plan — Manor of Four Relics Tribute
+# Build Plan — Manor of Four Relics
 
 Genre identified via serial/title research: first-person survival horror/FPS.
 

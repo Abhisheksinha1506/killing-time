@@ -4,7 +4,7 @@
 
 Explore a haunted mansion, find keys and four relics, and leave by the front door before the ghosts reach you.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://manor-of-four-relics.vercel.app
 
